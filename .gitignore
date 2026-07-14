@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# Output & logs (generated at runtime)
+output/*.json
+output/*.csv
+logs/*.log
+
+# Keep folder structure but ignore generated content
+!output/.gitkeep
+!logs/.gitkeep
+
+# OS / editor
+.DS_Store
+.vscode/

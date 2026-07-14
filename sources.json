@@ -1,0 +1,23 @@
+{
+  "_comment": "Each source defines the CSS selectors used to locate headlines on that site. Add new sites by copying a block and adjusting the selectors (use your browser's DevTools 'Inspect' to find them).",
+  "sources": [
+    {
+      "name": "bbc",
+      "url": "https://www.bbc.com/news",
+      "article_selector": "a[data-testid='internal-link']",
+      "title_selector": "h2[data-testid='card-headline']",
+      "link_attr": "href",
+      "base_url": "https://www.bbc.com",
+      "time_selector": null
+    },
+    {
+      "name": "hackernews",
+      "url": "https://news.ycombinator.com/",
+      "article_selector": "tr.athing",
+      "title_selector": "span.titleline a",
+      "link_attr": "href",
+      "base_url": "",
+      "time_selector": null
+    }
+  ]
+}
